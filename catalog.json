@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Mutual Non-Disclosure Agreement",
+    "description": "Standard terms for a mutual NDA allowing both parties to share confidential information for a defined purpose, with reciprocal obligations of confidentiality and use restrictions.",
+    "filename": "Mutual-NDA.md"
+  },
+  {
+    "name": "Mutual NDA Cover Page",
+    "description": "Cover page for the Mutual NDA providing usage instructions and fields to customise parties, purpose, term, and any modifications to the Standard Terms.",
+    "filename": "Mutual-NDA-coverpage.md"
+  },
+  {
+    "name": "Cloud Service Agreement",
+    "description": "Comprehensive standard agreement for cloud-based SaaS subscriptions, covering access rights, support, data handling, payment, IP, warranties, and liability.",
+    "filename": "CSA.md"
+  },
+  {
+    "name": "Design Partner Agreement",
+    "description": "Agreement for early-access partnerships where a design partner receives pre-release product access in exchange for providing structured feedback to help the provider develop the product.",
+    "filename": "design-partner-agreement.md"
+  },
+  {
+    "name": "Service Level Agreement",
+    "description": "Standard SLA defining uptime targets, the method for calculating availability, scheduled maintenance exclusions, and service credits for downtime on cloud services.",
+    "filename": "sla.md"
+  },
+  {
+    "name": "Professional Services Agreement",
+    "description": "Standard agreement for professional services engagements, supporting multiple statements of work, defining deliverables, IP ownership, change orders, and payment terms.",
+    "filename": "psa.md"
+  },
+  {
+    "name": "Data Processing Agreement",
+    "description": "Agreement governing the processing of personal data where the provider acts as a data processor on behalf of a customer controller, addressing GDPR and other privacy law obligations, sub-processors, and data subject rights.",
+    "filename": "DPA.md"
+  },
+  {
+    "name": "Software License Agreement",
+    "description": "Standard agreement for on-premise or self-hosted software licensing, covering installation rights, user accounts, updates, support, IP, warranties, and liability.",
+    "filename": "Software-License-Agreement.md"
+  },
+  {
+    "name": "Partnership Agreement",
+    "description": "Standard agreement for business partnerships defining each party's obligations, co-marketing activities, referral arrangements, revenue sharing, and IP ownership.",
+    "filename": "Partnership-Agreement.md"
+  },
+  {
+    "name": "Pilot Agreement",
+    "description": "Agreement for time-limited product evaluations by prospective customers, granting evaluation access, setting feedback obligations, and clarifying that no payment or commitment is required during the pilot period.",
+    "filename": "Pilot-Agreement.md"
+  },
+  {
+    "name": "Business Associate Agreement",
+    "description": "HIPAA-compliant agreement governing the handling and safeguarding of protected health information (PHI) by a business associate providing services to a covered entity.",
+    "filename": "BAA.md"
+  },
+  {
+    "name": "AI Addendum",
+    "description": "Addendum to supplement a main service agreement specifically for AI-powered product features, covering permitted uses, restrictions on high-risk AI use, data handling for AI training, and output disclaimers.",
+    "filename": "AI-Addendum.md"
+  }
+]
